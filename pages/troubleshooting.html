@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Troubleshooting</title>
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Troubleshooting Guide</h1>
+      <nav class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="deepseek-tui.html">DeepSeek-TUI</a>
+        <a href="openclaw-connect.html">OpenClaw</a>
+        <a href="render-deploy.html">Deploy on Render</a>
+        <a href="troubleshooting.html" class="active">Troubleshooting</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc">
+    <h2>DeepSeek-TUI does not start</h2>
+    <ul>
+      <li>Confirm runtime version matches project requirements.</li>
+      <li>Reinstall dependencies from lock file.</li>
+      <li>Run in a clean shell session.</li>
+    </ul>
+
+    <h2>OpenClaw connection timeout</h2>
+    <ul>
+      <li>Check `OPENCLAW_BASE_URL` protocol (`https://`).</li>
+      <li>Verify API key value and scope.</li>
+      <li>Try endpoint test via curl before launching TUI.</li>
+    </ul>
+
+    <h2>Render shows 404 on page refresh</h2>
+    <ul>
+      <li>Use file-based links (`pages/xxx.html`) as in this tutorial.</li>
+      <li>Ensure `staticPublishPath` points to the directory containing `index.html`.</li>
+      <li>Redeploy after confirming repository root path.</li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="../index.html">Back to home</a></p>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+</body>
+</html>

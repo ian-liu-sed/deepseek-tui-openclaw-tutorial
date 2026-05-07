@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect OpenClaw</title>
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Connect with OpenClaw</h1>
+      <nav class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="deepseek-tui.html">DeepSeek-TUI</a>
+        <a href="openclaw-connect.html" class="active">OpenClaw</a>
+        <a href="render-deploy.html">Deploy on Render</a>
+        <a href="troubleshooting.html">Troubleshooting</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc">
+    <h2>Deploy OpenClaw with DeepSeek-v4-pro</h2>
+    <p>Install CCswitch from GitHub: <br> <url>https://github.com/farion1231/cc-switch</url></p>
+    <pre><code>npm install -g openclaw@latest 
+install ccswitch latest release 
+</code></pre>
+
+    <h2>CCswitch Configure</h2>
+    <p>Open CCswitch and select openclaw icon.</p>
+    <pre><code>Click Add and select deepseek provider. do not change more settings and paste API key in the settings. 
+modelID is deepseek-v4-pro or deepseek-v4-flash, depends on your needs and quota.
+save it 
+set deepseek-v4-pro as default model in CCswitch Openclaw.
+</code></pre>
+
+    <h2>Openclaw launch</h2>
+    <ul>
+      <li>Now, Open your terminal and run the OpenClaw command.</li>
+    </ul>
+        <pre><code>openclaw gateway run  
+\\ which is used to launch the OpenClaw agent and connect with the model you configured in CCswitch.
+
+It is logs window and open another terminal window to run command below to test if the connection is successful.
+
+openclaw dashboard 
+\\ which will give you a url to open the dashboard. 
+
+</code></pre>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="render-deploy.html">Continue to Render deployment →</a></p>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+</body>
+</html>

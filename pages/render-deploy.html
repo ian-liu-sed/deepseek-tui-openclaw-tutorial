@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deploy on Render</title>
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Deploy Tutorial App on Render</h1>
+      <nav class="main-nav">
+        <a href="../index.html">Home</a>
+        <a href="deepseek-tui.html">DeepSeek-TUI</a>
+        <a href="openclaw-connect.html">OpenClaw</a>
+        <a href="render-deploy.html" class="active">Deploy on Render</a>
+        <a href="troubleshooting.html">Troubleshooting</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc">
+    <h2>Option A: Render Dashboard</h2>
+    <ol>
+      <li>Push this tutorial directory to a Git repository.</li>
+      <li>In Render, choose <strong>New +</strong> → <strong>Static Site</strong>.</li>
+      <li>Set publish directory to <code>.</code>.</li>
+      <li>Set build command to empty (or <code>echo "static"</code>).</li>
+    </ol>
+
+    <h2>Option B: Use render.yaml</h2>
+    <p>This project already includes a `render.yaml` file. Render can auto-detect it.</p>
+    <pre><code>services:
+  - type: web
+    name: deepseek-tui-openclaw-tutorial
+    runtime: static
+    buildCommand: "echo 'Static site ready'"
+    staticPublishPath: .
+</code></pre>
+
+    <h2>Post-deploy checks</h2>
+    <ul>
+      <li>Homepage loads without 404.</li>
+      <li>All tutorial page links resolve.</li>
+      <li>Assets under <code>styles/</code> and <code>scripts/</code> are reachable.</li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><a href="troubleshooting.html">Go to troubleshooting →</a></p>
+    </div>
+  </footer>
+
+  <script src="../scripts/main.js"></script>
+</body>
+</html>

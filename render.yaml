@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: deepseek-tui-openclaw-tutorial
+    runtime: static
+    buildCommand: "echo 'Static site ready'"
+    staticPublishPath: .
