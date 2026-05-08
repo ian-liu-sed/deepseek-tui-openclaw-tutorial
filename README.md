@@ -1,7 +1,6 @@
 # DeepSeek-TUI + OpenClaw Tutorial
 
-Static multi-page tutorial site: install **DeepSeek-TUI**, connect **OpenClaw** (with CCswitch / DeepSeek models), and deploy this project on **Render** as a static site.
-we have deployed our static web App on render.com: [DeepSeek-TUI OpenClaw Tutorial](https://deepseek-tui-openclaw-tutorial.onrender.com)
+## Static multi-page tutorial site: install **DeepSeek-TUI**, connect **OpenClaw** (with CCswitch / DeepSeek models), and deploy this project on **Render** as a static site. we have deployed our static web App on render.com: [DeepSeek-TUI OpenClaw Tutorial](https://deepseek-tui-openclaw-tutorial.onrender.com)
 ---
 
 ## Directory layout
